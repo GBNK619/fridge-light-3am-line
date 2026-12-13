@@ -8,3 +8,5 @@ The line is built as a tiny witness statement from the fridge light, so every re
 - **Witness punchline:** the fridge light closes by clearing the blamed party with a short, deadpan verification, turning the light from a prop into the only honest narrator in the kitchen.
 
 Keeping the three beats in chronological order (night raid, excuse, morning blame) lets the final witness beat reframe everything before it without needing extra setup.
+
+Validation: ran main.ts twice locally, byte-identical entry.txt within the character gate.
